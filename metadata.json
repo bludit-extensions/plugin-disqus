@@ -1,0 +1,10 @@
+{
+	"author": "Bludit",
+	"email": "",
+	"website": "https://github.com/bludit-extensions/plugin-disqus",
+	"version": "4.0.0",
+	"releaseDate": "2026-12-07",
+	"license": "MIT",
+	"compatible": "4.0",
+	"notes": ""
+}
